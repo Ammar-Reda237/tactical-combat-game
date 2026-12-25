@@ -3,8 +3,8 @@
 A turn-based console combat game built with Object-Oriented Programming where players manage their economy across rounds, buy weapons (AR / SMG) and armor, and battle either a randomized Bot or a second player using Time-To-Kill (TTK) calculations.
 
 ## Repository Structure
-- `python/` — Updated Python 3.10+ port refactored with list-based weapon/armor catalogs, rebalanced `FireRate` values scaled to weapon price tiers, encapsulated `Player` attributes, Bot affordability fix (`< 450`), `Bot` scoreboard labels, and integer validation across all menus and round counts.
-- `cpp/` — Original C++ prototype implementing the core game loop, `Player` class, `BotSys`, formatted `iomanip` scoreboards, match-winner announcement, and `cin` validation across menus, shops, and positive round counts.
+- `Python/` — Updated Python 3.10+ port refactored with list-based weapon/armor catalogs, rebalanced `FireRate` values scaled to weapon price tiers, encapsulated `Player` attributes, Bot affordability fix (`< 450`), `Bot` scoreboard labels, and integer validation across all menus and round counts.
+- `C++/` — Original C++ prototype implementing the core game loop, `Player` class, `BotSys`, formatted `iomanip` scoreboards, match-winner announcement, and `cin` validation across menus, shops, and positive round counts.
 
 ## Core Mechanics
 - **Game Modes:** Player vs. Bot and Player vs. Player.
@@ -13,8 +13,8 @@ A turn-based console combat game built with Object-Oriented Programming where pl
 - **Combat Resolution:** Determines each round winner via continuous TTK: `(opponent_hp / damage) * fire_rate`. Stats reset after wins/losses and persist across draws.
 
 ## How to Run
-- **Python:** Run the script in `python/` using Python 3.10+ (`match/case` syntax).
-- **C++:** Compile the source file in `cpp/` with a C++11+ compiler (built on Windows; uses `system("pause")` at exit).
+- **Python:** Run the script in `Python/` using Python 3.10+ (`match/case` syntax).
+- **C++:** Compile the source file in `C++/` with a C++11+ compiler (built on Windows; uses `system("pause")` at exit).
 
 ## Known Issues & Roadmap
 - **C++ Refactor & Sync:** Move hardcoded weapon/armor data in `ArShop`, `SmgShop`, and `BotSys` into arrays/structs, sync the rebalanced `fire_rate` values from Python, align the Bot affordability threshold (`450` instead of `550`), and update `"Player 2"` labels in Bot mode.
